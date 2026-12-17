@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/abaqus_file_creator/__init__.py
+src/abaqus_file_creator.egg-info/PKG-INFO
+src/abaqus_file_creator.egg-info/SOURCES.txt
+src/abaqus_file_creator.egg-info/dependency_links.txt
+src/abaqus_file_creator.egg-info/requires.txt
+src/abaqus_file_creator.egg-info/top_level.txt
+src/abaqus_file_creator/simp/__init__.py
+src/abaqus_file_creator/simp/__main__.py
+src/abaqus_file_creator/simp/gui.py
+src/abaqus_file_creator/simp/image.py
+src/abaqus_file_creator/simp/mesh.py
+tests/test_package_foundation.py
+tests/test_simp_mesher.py

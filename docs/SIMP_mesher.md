@@ -1,7 +1,7 @@
 # Meshing a pixel image created using SIMP
 
 SIMP (Solid Isotropic Material with Penalisation) can produce a pixelated
-topology. The sample image is `tests/SIMP/261217_example_1.png`.
+topology. The sample image is `tests/SIMP/Inputs/261217_example_1.png`.
 
 ## Application
 
