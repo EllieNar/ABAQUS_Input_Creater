@@ -104,3 +104,9 @@ Activate:
 Run tests:
 
 `pytest`
+
+## Tasks
+
+Changes will be conducted in steps called 'tasks'. The current task is detailed
+in the TASKS.md, and is titled CURRENT TASK. This should be used to guide an
+approach to the user's prompt to CODEX.
